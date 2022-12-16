@@ -5,3 +5,7 @@
 * At least 16 GB of RAM 
 
 * 1 TB HD - XFS filesystem recommended
+
+* In case you want to enable the Kubernetes option:
+> * Keep the kube_config file and namespace ready with you
+> * After cloning the ASF code, go into the /opt/asf/ directory and update _**.kube_vars**_ file with NAMESPACE and kube_config location.
