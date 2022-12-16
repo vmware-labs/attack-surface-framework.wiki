@@ -2,7 +2,7 @@
 
 Attack Surface Framework is a tool designed to protect organizations acting as an attack surface watchdog. It is designed to augment existing cybersecurity efforts with a unique protective layer for an enterprise’s attack surface. Given an "Object" which can be a: Domain, IP Address, or CIDR (Internal or External), ASF will discover assets/subdomains, enumerate their ports and services, track deltas and serve as a continuous and flexible attacking and alerting framework leveraging an additional layer of support against 0-day vulnerabilities with publicly available POCs.
 
-# ** Motivation**
+# **Motivation**
 Domains, IP Addresses, and CIDR (Classless Interdomain Routing, also known as supernetting) are a vital part of any enterprise ‘surface’ infrastructure. They are also ideal targets for today’s threat actors. Currently, there is no single-pane-of-glass method to automate the discovery of dynamic assets (and their associated vulnerabilities) through continuous scanning or exploitation. Existing solutions are proprietary, designed exclusively for a specific technology or program, and not readily scalable. This makes defending the ever-changing dynamic ecosystem a spotty affair, with varying levels of siloed security that may or may not communicate with other components.
 
 ### A day 0 in the life
