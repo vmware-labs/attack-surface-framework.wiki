@@ -3,6 +3,7 @@ _Note: All the build steps need to be performed as **root**_
 1. Clone the ASF repository:
 git clone https://github.com/vmware-labs/attack-surface-framework.git /opt/asf
 2. cd /opt/asf/
+1. Edit _**.kube_vars**_ file, in case you want to enable Kubernetes option. Update it with your namespace and kube_config file path.
 3. Run ./setup.sh
 4. Assign your username, email, and password when prompted. This will be used to login to GUI of ASF
 5. A question will be prompted: Would you like to use kubernetes cluster (y/n)?
@@ -13,6 +14,7 @@ Press 'n' if you don't want to use Kubernetes and use Docker for running the job
 ASF is not meant to be publicly exposed, assuming you install it on a cloud provider or even on a local instance, we recommend accessing it using port forwarding through SSH, here is an example:
 
 ssh -i "key.pem" -L 2021:127.0.0.1:2021 user@yourhost - For ASF GUI
+
 ssh -i "key.pem" -L 9045:127.0.0.1:9045 user@yourhost - To access Graylog2 Panel
 
 Then open your browser and go to:
