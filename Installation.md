@@ -3,10 +3,10 @@ _Note: All the build steps need to be performed as **root**_
 1. Clone the ASF repository:
 git clone https://github.com/vmware-labs/attack-surface-framework.git /opt/asf
 2. cd /opt/asf/
-1. Edit _**.kube_vars**_ file, in case you want to enable Kubernetes option. Update it with your namespace and kube_config file path.
+1. [Optional] Edit _**.kube_vars**_ file, in case you want to enable the Kubernetes option. Update it with your namespace and kube_config file path.
 3. Run ./setup.sh
-4. Assign your username, email, and password when prompted. This will be used to login to GUI of ASF
-5. A question will be prompted: Would you like to use kubernetes cluster (y/n)?
+4. Assign your username, email, and password when prompted. This will be used to login to the GUI of ASF
+5. A question will be prompted: Would you like to use Kubernetes cluster (y/n)?
 Press 'y' if you want to use the Kubernetes cluster to run the jobs.
 Press 'n' if you don't want to use Kubernetes and use Docker for running the jobs.
 
